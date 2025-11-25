@@ -1,0 +1,2 @@
+2025-11-24 12:18:05.799 DEBUG 97990 --- [http-nio-9090-exec-8] c.t.bmi.controllers.IndexController      : calculateBodyMassIndex... 0.4 : 3.0
+2025-11-24 12:18:16.829 DEBUG 97990 --- [http-nio-9090-exec-1] c.t.bmi.controllers.IndexController      : calculateBodyMassIndex... 0.5 : 3.0

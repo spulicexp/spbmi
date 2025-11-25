@@ -1,14 +1,11 @@
 package com.tericcabrel.bmi.dtos;
 
-import lombok.Data;
-
 import static com.tericcabrel.bmi.utils.Constants.*;
 
-@Data
 public class ResultDto {
-    double bmi;
+    private double bmi;
 
-    String description;
+    private String description;
 
     public ResultDto(double bmi) {
         this.bmi = bmi;
@@ -38,4 +35,13 @@ public class ResultDto {
 
         return BMI_OBESITY_CLASS_THREE;
     }
+
+    public String getDescription() {
+        return this.description;
+    }
+
+    public double getBmi() {
+        return this.bmi;
+    }
+
 }
